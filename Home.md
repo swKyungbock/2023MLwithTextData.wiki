@@ -1,4 +1,4 @@
-### Welcome to the <<2023 ML with TextData>>!<br>
+### Welcome to the <2023 ML with Korea Text Data>!<br>
 (2023.08.13/08.15)
 
 # 수업목차
