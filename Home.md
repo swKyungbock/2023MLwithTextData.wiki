@@ -17,10 +17,9 @@
 1. 라이브러리 API레퍼런스
 > 1) pandas(판다스-데이터분석 라이브러리): [https://pandas.pydata.org/docs/reference/index.html](https://pandas.pydata.org/docs/reference/index.html) 
 > 2) numpy(넘파이-수치계산 라이브러리) : [https://numpy.org/doc/stable/reference/](https://numpy.org/doc/stable/reference/)
-> 3) sklearn(사이킷런-머신러닝 라이브러리) : [https://scikit-learn.org/stable/modules/classes.html](https://scikit-learn.org/stable/modules/classes.html)
 > 3) matplotlib(맷플롯립- 데이터 시각화 라이브러리) : [https://matplotlib.org/stable/api/index.html](https://matplotlib.org/stable/api/index.html) 
 > 4) seaborn(시본-데이터 시각화 라이브러리) : https://seaborn.pydata.org/api.html
-
+> 5) sklearn(사이킷런-머신러닝 라이브러리) : [https://scikit-learn.org/stable/modules/classes.html](https://scikit-learn.org/stable/modules/classes.html)
 2. 다양한 예제 및 대회
 > 1) 캐글 : [https://www.kaggle.com/](https://www.kaggle.com/)
 > 2) 데이콘 : [https://dacon.io/](https://dacon.io/)
