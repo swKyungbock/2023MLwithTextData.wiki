@@ -5,7 +5,7 @@
 ### 8월 13일(1일차)
 1. 오리엔테이션-어쩌다 한국어 텍스트 분석 [[ppt](https://github.com/swKyungbock/2023MLwithTextData/blob/main/01_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%EC%96%B4%EC%A9%8C%EB%8B%A4_%ED%95%9C%EA%B5%AD%EC%96%B4_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EB%B6%84%EC%84%9D.pdf)]
 2. 오늘,우리에게 필요한 머신러닝 살펴보기1 [[ppt](https://github.com/swKyungbock/2023MLwithTextData/blob/main/02_%EC%98%A4%EB%8A%98%2C%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C%ED%95%84%EC%9A%94%ED%95%9C%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D1.pdf)]
-3. 5장 연합뉴스 타이틀 주제 분류 [ppt],[[참고code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/5%EC%9E%A5(%EB%B0%B0%ED%8F%AC%EC%9A%A9)%5B%EC%B0%B8%EA%B3%A0%5D%EA%B2%B0%EC%A0%95%ED%8A%B8%EB%A6%AC%EC%99%80_%EB%9E%9C%EB%8D%A4%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8.ipynb)][[5장code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/5%EC%9E%A5(%EB%B0%B0%ED%8F%AC%EC%9A%A9)%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4_%ED%83%80%EC%9D%B4%ED%8B%80_%EB%B6%84%EB%A5%98.ipynb)]
+3. 5장 연합뉴스 타이틀 주제 분류 [[ppt](https://github.com/swKyungbock/2023MLwithTextData/blob/main/01_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%EC%96%B4%EC%A9%8C%EB%8B%A4_%ED%95%9C%EA%B5%AD%EC%96%B4_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EB%B6%84%EC%84%9D.pdf)],[[참고code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/5%EC%9E%A5(%EB%B0%B0%ED%8F%AC%EC%9A%A9)%5B%EC%B0%B8%EA%B3%A0%5D%EA%B2%B0%EC%A0%95%ED%8A%B8%EB%A6%AC%EC%99%80_%EB%9E%9C%EB%8D%A4%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8.ipynb)][[5장code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/5%EC%9E%A5(%EB%B0%B0%ED%8F%AC%EC%9A%A9)%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4_%ED%83%80%EC%9D%B4%ED%8B%80_%EB%B6%84%EB%A5%98.ipynb)]
 4. 6장 국민청원 데이터 시각화와 분류 [ppt],[code]
 ### 8월 15일(2일차)
 5. 오늘, 우리에게 필요한 머신러닝 살펴보기2 [ppt]
