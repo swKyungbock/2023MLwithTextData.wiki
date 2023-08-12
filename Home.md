@@ -3,7 +3,7 @@
 
 # 수업목차
 ### 8월 13일(1일차)
-1. 오리엔테이션-어쩌다 한국어 텍스트 분석 [[ppt](bit.ly/01_오리엔테이션)]
+1. 오리엔테이션-어쩌다 한국어 텍스트 분석 [[ppt](https://github.com/swKyungbock/2023MLwithTextData/blob/main/01_%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%EC%96%B4%EC%A9%8C%EB%8B%A4_%ED%95%9C%EA%B5%AD%EC%96%B4_%ED%85%8D%EC%8A%A4%ED%8A%B8_%EB%B6%84%EC%84%9D.pdf)]
 2. 오늘,우리에게 필요한 머신러닝 살펴보기1 [ppt]
 3. 5장 연합뉴스 타이틀 주제 분류 [ppt],[code]
 4. 6장 국민청원 데이터 시각화와 분류 [ppt],[code]
