@@ -21,6 +21,8 @@
 > 3) matplotlib(맷플롯립- 데이터 시각화 라이브러리) : [https://matplotlib.org/stable/api/index.html](https://matplotlib.org/stable/api/index.html) 
 > 4) seaborn(시본-데이터 시각화 라이브러리) : https://seaborn.pydata.org/api.html
 > 5) sklearn(사이킷런-머신러닝 라이브러리) : [https://scikit-learn.org/stable/modules/classes.html](https://scikit-learn.org/stable/modules/classes.html)
+> 6) TensorFlow(텐서 플로우) : [https://www.tensorflow.org/api_docs/python/tf/all_symbols](https://www.tensorflow.org/api_docs/python/tf/all_symbols)
+> 7) Keras(케라스) : [https://keras.io/api/](https://keras.io/api/)
 2. 다양한 예제 및 대회
 > 1) 캐글 : [https://www.kaggle.com/](https://www.kaggle.com/)
 > 2) 데이콘 : [https://dacon.io/](https://dacon.io/)
