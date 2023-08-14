@@ -10,7 +10,7 @@
 ### 8월 15일(2일차)
 4. 오늘, 우리에게 필요한 머신러닝 살펴보기2 [[ppt](https://github.com/swKyungbock/2023MLwithTextData/blob/main/04_%EC%98%A4%EB%8A%98%2C%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C%ED%95%84%EC%9A%94%ED%95%9C%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D2.pdf)]
 5. 6장 국민청원 데이터 시각화와 분류 [ppt],[code]
-6. 7장 '120다산콜재단' 토픽 모델링과 RNN,LSTM [ppt],[[LDA code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/7%EC%9E%A5_1_120%EB%8B%A4%EC%82%B0%EC%BD%9C%EC%9E%AC%EB%8B%A8_LDA.ipynb)]
+6. 7장 '120다산콜재단' 토픽 모델링과 RNN,LSTM [ppt],[[LDA code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/7%EC%9E%A5_1_120%EB%8B%A4%EC%82%B0%EC%BD%9C%EC%9E%AC%EB%8B%A8_LDA.ipynb)],[[RNN code](https://github.com/swKyungbock/2023MLwithTextData/blob/main/7%EC%9E%A5_2_120%EB%8B%A4%EC%82%B0%EC%BD%9C%EC%9E%AC%EB%8B%A8(RNN).ipynb)]
 7. 8장 인프런 이벤트 댓글 분석 [ppt],[code]
 8. [개별프로젝트] 우리들의 어쩌다 텍스트 분석 ★
 
